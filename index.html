@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="sv">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111c2d"><title>Sjulnässkolans Hockeycup – Två matchplaner</title><style>
+:root{color-scheme:dark;--bg:#0b1422;--panel:#17283e;--line:#344b63;--fg:#edf6ff;--muted:#abbfd5;--blue:#92d7ff;--gold:#f4c26b;--green:#7cdeb9;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.4}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#263f5d,transparent 65%),var(--bg);color:var(--fg);min-height:100vh}header{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 4%;background:#0b1626;border-bottom:1px solid var(--line)}.brand{display:flex;gap:10px;align-items:center}.brand svg{width:48px;color:#9bd8ff}.brand small{font-size:.7rem;letter-spacing:.1em;font-weight:750;color:var(--muted);display:block}.brand b{font-size:1.65rem;line-height:1;letter-spacing:.04em}.header-right{display:flex;gap:9px;align-items:center;flex-wrap:wrap;justify-content:flex-end}#saved{color:var(--muted);font-size:.8rem}button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:var(--blue);color:#11283e;font-weight:800;padding:11px 18px;border-radius:9px}button:hover{filter:brightness(1.12)}button.secondary{background:#243951;color:#e4f3ff;border:1px solid #46617c}button.danger{background:#62343e;color:#ffe5e7}button:disabled{opacity:.4;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}button.small{font-size:.85rem;padding:7px 10px}input,select{padding:10px;background:#0d192b;border:1px solid #52667d;border-radius:8px;width:100%;min-width:0}input::placeholder{color:#7b8da4}main{max-width:1600px;margin:auto;padding:24px 4% 40px;min-height:calc(100vh - 138px)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.1}h2{font-size:1.25rem}h3{font-size:1.03rem}.muted{color:var(--muted)}.eyebrow{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;font-weight:850;color:var(--blue);margin-bottom:7px}.heading{margin-bottom:20px}.heading p{margin-top:8px}.panel{background:linear-gradient(135deg,#192a41,#142337);border:1px solid var(--line);border-radius:13px;padding:20px;min-width:0}.setup-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.fields{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.field{display:flex;flex-direction:column;gap:6px;flex:1;min-width:110px}.field label{font-size:.88rem;color:var(--muted);font-weight:700}.names{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.name{display:flex;align-items:center;gap:8px}.name span{background:#2b4058;color:#d1e2f5;min-width:27px;text-align:center;border-radius:7px;padding:5px 0;font-size:.78rem;font-weight:800}.actions{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-top:15px}.time-plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.metric{background:#0d1b2c;border:1px solid #324963;padding:13px;border-radius:9px}.metric small{display:block;color:var(--muted);font-size:.8rem}.metric strong{font-size:1.65rem;display:block;font-variant-numeric:tabular-nums}.plan-lines{display:grid;gap:8px;margin:12px 0}.plan-line{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;border-bottom:1px solid #30445a;padding-bottom:7px}.notice{background:#42361f;color:#ffe0a5;padding:12px;border-radius:9px;border:1px solid #82683e;margin:12px 0}.info{font-size:.88rem;color:var(--muted);margin-top:12px}.clock-panel{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;background:#0a1627;border:1px solid #456582;border-radius:14px;padding:16px 24px;margin-bottom:16px;position:sticky;top:0;z-index:4;box-shadow:0 6px 18px #0004}.clock-panel.running{border-color:#518e82}.clock-panel.ended{border-color:#d59b56}.clock{font-size:clamp(4rem,9vw,7.7rem);font-weight:850;letter-spacing:-.065em;font-variant-numeric:tabular-nums;line-height:.95;text-align:center;color:#f1faff}.clock.running{color:#8df4c3}.clock.ended{color:#ffcd7e}.clock-label{color:var(--muted);font-size:.85rem;font-weight:800;letter-spacing:.1em;text-align:center;text-transform:uppercase;margin-top:7px}.clock-side h2{font-size:clamp(1.3rem,2vw,1.75rem)}.clock-actions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;align-items:center}.clock-actions button.primary{font-size:1.1rem;min-width:140px}.rounddots{display:flex;gap:4px;margin-top:11px;flex-wrap:wrap;max-width:350px}.dot{height:6px;width:18px;border-radius:4px;background:#344960}.dot.done{background:#75d9b1}.dot.now{background:#9bd8ff}.status{display:inline-block;border-radius:30px;padding:4px 9px;letter-spacing:.05em;font-size:.72rem;font-weight:850;text-transform:uppercase;background:#243a52;color:#c3dbf4}.status.live{background:#173d37;color:var(--green)}.status.gold{background:#4b3a22;color:#ffce79}.arena-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}.arena{padding:0;overflow:hidden;border-top:4px solid var(--accent)}.arena .arena-head{padding:13px 14px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px}.arena-head h2{overflow-wrap:anywhere;color:var(--accent);font-size:1.23rem}.arena-head .status{margin-left:auto;white-space:nowrap}.arena-body{padding:14px}.match{background:#0c192b;border:1px solid #354b66;border-radius:10px;padding:12px}.match-title{text-transform:uppercase;letter-spacing:.1em;font-size:.73rem;font-weight:800;text-align:center;color:var(--accent);margin-bottom:10px}.scoreline{display:grid;grid-template-columns:minmax(0,1fr) 42px 9px 42px minmax(0,1fr);gap:5px;align-items:center;min-height:63px}.player{overflow-wrap:anywhere;text-align:center;font-weight:800}.score{appearance:textfield;text-align:center;font-size:1.4rem;font-weight:850;padding:8px 0}.score::-webkit-inner-spin-button,.score::-webkit-outer-spin-button{appearance:none}.colon{text-align:center;font-weight:900;color:#a6bad0}.next{padding-top:12px;color:var(--muted);font-size:.84rem;overflow-wrap:anywhere}.next b{color:var(--fg)}.table-wrap{overflow-x:auto;margin-top:10px}table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{padding:7px 5px;border-bottom:1px solid #30445a;text-align:right;white-space:nowrap}th{font-size:.75rem;color:var(--muted)}th:nth-child(2),td:nth-child(2){text-align:left;width:100%;max-width:130px;overflow:hidden;text-overflow:ellipsis}td:first-child,th:first-child{text-align:left}td:last-child{font-weight:850}.leader{background:#204453}.schedule{font-size:.85rem;margin-top:12px;padding-top:8px;border-top:1px solid var(--line)}summary{cursor:pointer; font-weight:750;color:#bcd1e7}.fixture{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid #2c4055;padding:7px 0;align-items:center}.fixture span{overflow-wrap:anywhere}.korpen{margin-top:15px;border-top:4px solid #bda5f5;display:grid;grid-template-columns:1fr 1.15fr;gap:20px;align-items:center}.korpen h2{color:#cbb6ff}.korpen-pair{border:1px solid #62557c;background:#211e38;padding:13px;border-radius:10px}.korpen-pair .actions{justify-content:center;margin-top:8px}.pick{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{font-size:.8rem;padding:5px 8px;background:#273d54;border:1px solid #3f5870;border-radius:6px}.final-actions{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:15px}.final-actions .actions{margin:0}.qualifiers{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:15px}.qualifier strong{display:block;overflow-wrap:anywhere}.champion{text-align:center;padding:34px;border:1px solid #e4b965;background:linear-gradient(135deg,#573e20,#222b3e);margin-bottom:20px}.champion h1{color:#ffe4ac;overflow-wrap:anywhere}.champion .trophy{font-size:4rem}.error{color:#ffbec7;min-height:0;font-size:.9rem;margin:10px 0}.toast{position:fixed;bottom:20px;right:20px;background:#294663;border:1px solid #729abf;max-width:calc(100% - 40px);padding:15px 20px;border-radius:10px;z-index:10;box-shadow:0 12px 28px #0006}footer{padding:15px 4%;display:flex;justify-content:space-between;font-size:.75rem;letter-spacing:.04em;color:#8ea9c3;border-top:1px solid var(--line)}.empty{text-align:center;padding:25px 5px;color:var(--muted)}.rink{width:41px;height:24px;flex:none;color:var(--accent)}.clock-settings{display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-top:8px}.clock-settings select{width:auto;padding:6px 9px;font-size:.9rem}
+@media(max-width:1050px){.arena-grid{gap:9px}.arena-body{padding:10px}.arena .arena-head{padding:12px 10px}.rink{display:none}.arena-head h2{font-size:1.05rem}.scoreline{grid-template-columns:minmax(0,1fr) 34px 7px 34px minmax(0,1fr);gap:4px}.player{font-size:.88rem}.clock-panel{padding:13px;gap:12px}#saved{display:none}}
+@media(max-width:760px){header{flex-wrap:wrap;gap:9px}.brand svg{width:38px}.brand b{font-size:1.35rem}.brand small{font-size:.58rem}.header-right{justify-content:flex-start}.header-right button{padding:7px 10px;font-size:.85rem}main{padding:18px 4%}.setup-grid,.arena-grid,.korpen{grid-template-columns:1fr}.clock-panel{position:relative;grid-template-columns:1fr 1fr;gap:12px}.clock-center{grid-column:1/-1;grid-row:1}.clock-actions{justify-content:flex-end}.clock-side{grid-row:2}.clock-settings{justify-content:flex-end}.clock{font-size:5rem}.arena-body{padding:14px}.arena-head h2{font-size:1.23rem}.rink{display:block}.scoreline{grid-template-columns:minmax(0,1fr) 47px 10px 47px minmax(0,1fr)}.player{font-size:1rem}.qualifiers{grid-template-columns:1fr 1fr}.final-actions{flex-direction:column;align-items:stretch}.panel{padding:15px}.arena{padding:0}.names{gap:7px}.name span{min-width:24px}.name input{padding:9px}footer{gap:10px}}@media(max-width:370px){.names{grid-template-columns:1fr}.clock-actions{justify-content:stretch}.clock-actions button{min-width:0;width:100%}.clock-settings{flex-wrap:wrap}.clock-side h2{font-size:1.1rem}}
+#reset-dialog,#stop-dialog{border:1px solid #526e8b;background:#182c43;color:var(--fg);border-radius:15px;padding:25px;max-width:min(460px,calc(100% - 32px));box-shadow:0 20px 55px #0009}
+#reset-dialog::backdrop,#stop-dialog::backdrop{background:#07111cbb}
+#reset-dialog h2,#stop-dialog h2{font-size:1.6rem;margin-bottom:10px}
+#reset-dialog p,#stop-dialog p{color:var(--muted);line-height:1.55}
+#reset-dialog .actions,#stop-dialog .actions{justify-content:flex-end;margin-top:20px}
+.count-stepper{display:grid;grid-template-columns:42px minmax(48px,1fr) 42px;align-items:stretch;gap:5px}
+.count-stepper button{padding:7px 0;font-size:1.35rem;line-height:1;font-weight:850;min-height:44px}
+.count-stepper input{text-align:center;font-size:1.12rem;font-weight:850;appearance:textfield;padding:8px 2px}
+.count-stepper input::-webkit-inner-spin-button,.count-stepper input::-webkit-outer-spin-button{appearance:none;margin:0}
+.field:has(.count-stepper){min-width:155px}
+
+/* Dedicated medal playoff — no group tables or unused arenas. */
+.playoff-heading{margin-bottom:18px}.playoff-heading h1{font-size:clamp(2rem,4vw,3.4rem)}
+.qualifier{padding:14px 16px;border-top:3px solid var(--blue)}.qualifier:last-child{border-top-color:var(--gold)}.qualifier strong{font-size:clamp(1rem,1.65vw,1.4rem);margin:7px 0 2px}
+.playoff-bracket{padding:clamp(14px,2.4vw,28px);background:linear-gradient(145deg,#172940,#101c2c);margin-top:10px}
+.bracket-grid{display:grid;grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr);align-items:stretch;gap:12px}
+.bracket-column{display:grid;gap:14px;min-width:0}.bracket-column-label{font-size:.8rem;letter-spacing:.13em;color:var(--muted);font-weight:850}
+.bracket-match{--tone:#8ad0ff;background:#0d192a;border:1px solid #3a536e;border-left:4px solid var(--tone);border-radius:11px;padding:14px;min-width:0}
+.bracket-match.gold{--tone:#f5c46e}.bracket-match.bronze{--tone:#dca67e}.bracket-match.active-match{border-color:var(--tone)}
+.bracket-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:12px}.bracket-head .eyebrow{color:var(--tone);margin-bottom:3px}.bracket-head h3{font-size:clamp(1rem,1.7vw,1.45rem);line-height:1.2}.bracket-head .status{flex:none}
+.bracket-player{display:grid;grid-template-columns:minmax(0,1fr) 58px;gap:12px;align-items:center;min-height:48px;padding:7px 10px;background:#1a2c42;border-radius:7px;margin-top:5px;font-size:clamp(1rem,1.6vw,1.35rem);font-weight:800}.bracket-player span{overflow-wrap:anywhere}.bracket-player b{text-align:center;font-variant-numeric:tabular-nums}.bracket-player.match-winner{background:#1c453c;color:#a6f2cc}.bracket-player.waiting{color:var(--muted);font-size:1rem;font-weight:600}.bracket-score{width:58px;font-size:1.4rem;padding:5px}
+.bracket-connector{display:flex;align-items:center;justify-content:center;position:relative;min-width:0;color:var(--muted);font-weight:700;font-size:.75rem;text-align:center;padding-top:29px}
+.connector-line{position:absolute;width:100%;height:50%;border:2px solid #526c88;border-left:none;border-right:none;top:31%}.connector-line:after{content:"";position:absolute;left:50%;height:100%;border-left:2px solid #526c88}.bracket-connector span{z-index:1;background:#16263a;border:1px solid #526c88;padding:7px;border-radius:7px}
+.podium-screen{text-align:center;background:radial-gradient(ellipse at 50% 12%,#64502e 0,transparent 58%),linear-gradient(145deg,#1e3048,#101c2b);border:1px solid #9a783e;padding:clamp(18px,4vw,48px)}
+.podium-screen>.eyebrow{color:#f5cd87}.podium-trophy{font-size:clamp(3rem,7vw,5rem);line-height:1.15;margin:6px 0}.podium-screen h1{color:#ffe7b0;font-size:clamp(2rem,5vw,4rem)}.podium-screen>p{margin-top:10px;font-size:1.15rem}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:clamp(5px,2vw,20px);max-width:900px;margin:32px auto 0}
+.podium-place{--metal:#e2af62;--metal-dark:#987039;min-width:0;display:grid;justify-items:center;align-content:end}.podium-place.silver{--metal:#d1dfed;--metal-dark:#70859e}.podium-place.bronze{--metal:#e1a477;--metal-dark:#985c3d}
+.medal{background:linear-gradient(145deg,#fff3,transparent),var(--metal);color:#152337;border:3px solid #fff6;outline:2px solid var(--metal-dark);border-radius:50%;width:clamp(48px,7vw,80px);height:clamp(48px,7vw,80px);display:grid;place-items:center;font-size:clamp(1.5rem,4vw,2.7rem);font-weight:900;box-shadow:0 6px 15px #0005;margin-bottom:12px}
+.podium-label{font-weight:850;letter-spacing:.16em;text-transform:uppercase;font-size:.9rem;color:var(--metal)}.podium-place h2{color:var(--fg);overflow-wrap:anywhere;font-size:clamp(.95rem,2.4vw,1.9rem);margin:5px 0 15px}
+.podium-block{width:100%;height:clamp(80px,13vw,164px);border:1px solid var(--metal);border-radius:9px 9px 0 0;background:linear-gradient(135deg,var(--metal-dark),#142438);display:grid;place-items:center;color:var(--metal);font-size:clamp(2.5rem,6vw,5rem);font-weight:900}
+.podium-place.gold .podium-block{height:clamp(130px,21vw,250px)}.podium-place.bronze .podium-block{height:clamp(60px,10vw,120px)}.podium-summary{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 24px;padding-top:20px;border-top:1px solid #91784a;color:var(--muted);font-size:.92rem}.podium-summary b{color:var(--fg)}.podium-screen .podium-time{font-size:.9rem;margin-top:16px}.podium-actions{justify-content:center}
+@media(max-width:760px){.bracket-grid{grid-template-columns:1fr;gap:16px}.bracket-connector{display:none}.bracket-column{gap:9px}.bracket-player{font-size:1rem}.bracket-head h3{font-size:1.15rem}.qualifier{padding:12px}.podium{gap:6px;margin-top:24px}.podium-place h2{font-size:clamp(.88rem,3vw,1.2rem)}.podium-summary{flex-direction:column;gap:6px}}
+
+/* Two competition arenas, two independent practice arenas. */
+.arena-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.training-section{margin-top:22px;border:1px solid #3b5068;border-radius:14px;padding:17px;background:#111f32}
+.training-heading{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:12px}
+.training-heading p{font-size:.9rem;margin-top:3px}
+.training-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.reserve-card{border-top:4px solid var(--accent);padding:16px}
+.reserve-head .eyebrow,.reserve-head h2{color:var(--accent)}
+.reserve-match{margin-top:12px;padding:12px;background:#101b2d;border:1px solid var(--line);border-radius:8px;min-height:77px;display:grid;align-content:center;text-align:center}
+.reserve-match .match-title{margin-bottom:5px}
+.reserve-versus{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:9px;overflow-wrap:anywhere}
+.reserve-form{margin-top:10px}
+.reserve-form .actions{margin-top:8px}
+.waiting-line{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding-top:12px;font-size:.88rem}
+.qualifier.runner-up{border-top-color:var(--gold)}
+@media(max-width:760px){.arena-grid,.training-grid{grid-template-columns:1fr}.training-heading{flex-direction:column;align-items:stretch}.training-section{padding:11px}}
+
+</style></head>
+<body><header><div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 5h38v26L24 44 5 31z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 15 17h9M35 13 20 30h-9" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="24" cy="35" rx="5" ry="2" fill="currentColor"/></svg><div><small>SJULNÄSSKOLAN · TVÅ MATCHPLANER</small><b>HOCKEYCUP</b></div></div><div class="header-right"><span id="saved">Sparas lokalt</span><button id="sound" class="secondary">♪ Testa ljud</button><button id="full" class="secondary">⛶ Helskärm</button></div></header>
+<main id="app"></main><footer><span>SJULNÄSSKOLANS HOCKEYCUP</span><span>Två matchplaner. Två träningsplaner. En mästare.</span></footer>
+<dialog id="reset-dialog" aria-labelledby="reset-heading" aria-describedby="reset-description">
+  <div class="eyebrow">Ny turnering</div>
+  <h2 id="reset-heading">Starta om cupen?</h2>
+  <p id="reset-description">Alla namn, matcher och resultat i den pågående turneringen tas bort. Du kommer tillbaka till anmälan.</p>
+  <form method="dialog" class="actions">
+    <button class="secondary" value="cancel" autofocus>Avbryt</button>
+    <button class="danger" value="reset">Ja, starta om</button>
+  </form>
+</dialog>
+<dialog id="stop-dialog" aria-labelledby="stop-heading" aria-describedby="stop-description">
+  <div class="eyebrow">Matchklockan</div>
+  <h2 id="stop-heading">Avsluta omgången i förtid?</h2>
+  <p id="stop-description">Matchklockan stoppas för alla arenor, slutsignalen ljuder och du kan registrera matchresultaten.</p>
+  <form method="dialog" class="actions">
+    <button class="secondary" value="cancel" autofocus>Avbryt</button>
+    <button class="danger" value="stop">Ja, avsluta matcherna</button>
+  </form>
+</dialog>
+<script>
+'use strict';
+const KEY='sjulnas-hockeycup-two-arenas-v1';
+const arenas=[{name:'NHL',color:'#8ad0ff'},{name:'SHL',color:'#f4c966'}];
+const trainingArenas=[{name:'Hockeyallsvenskan',color:'#7adab9',number:'03'},{name:'Korpen',color:'#cbb6ff',number:'04'}];
+const rink='<svg class="rink" viewBox="0 0 60 34" fill="none" aria-hidden="true"><rect x="1" y="1" width="58" height="32" rx="10" stroke="currentColor" stroke-width="1.5"/><path d="M30 1v32M14 1v32M46 1v32" stroke="currentColor"/><circle cx="30" cy="17" r="6" stroke="currentColor"/><rect x="2" y="12" width="5" height="10" rx="2" stroke="currentColor"/><rect x="53" y="12" width="5" height="10" rx="2" stroke="currentColor"/></svg>';
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>{s=Math.max(0,Math.ceil(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const minText=s=>{let x=Math.abs(s);return (s<0?'−':'')+Math.floor(x/60)+' min'+(x%60?' '+x%60+' s':'')};
+const sizes=n=>[0,1].map(i=>Math.floor(n/2)+(i<n%2?1:0));
+const roundsFor=n=>Math.max(...sizes(n).map(x=>x*(x-1)/2));
+const breaks=r=>(r-1)*90+240+90;
+function recommend(n,total){const r=roundsFor(n);return Math.max(30,Math.min(240,15*Math.floor((total*60-300-breaks(r))/(r+2)/15)))}
+function estimate(n,t){const r=roundsFor(n);return (r+2)*t+breaks(r)}
+const fresh=()=>({count:8,total:50,duration:240,manual:false,names:Array(8).fill(''),players:[],groups:[],round:0,rounds:0,stage:'setup',phase:'ready',remaining:240,deadline:null,startedAt:null,finishedAt:null,playoff:null,trainingPairs:[null,null],trainingCounts:{},draft:{},roundLength:240});
+let s=fresh();try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&Array.isArray(saved.groups)&&Array.isArray(saved.names))s=saved}catch(e){}
+const app=document.getElementById('app');
+function save(){try{localStorage.setItem(KEY,JSON.stringify(s));document.getElementById('saved').textContent='✓ Sparad lokalt'}catch(e){document.getElementById('saved').textContent='Sparning saknas'}}
+let toastTimer;function toast(msg){document.querySelector('.toast')?.remove();let el=document.createElement('div');el.className='toast';el.role='status';el.textContent=msg;document.body.append(el);clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.remove(),5000)}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function makeMatch(a,b){return {a,b,sa:null,sb:null}}
+function schedule(ids,R){let arr=[...ids],matches=[];if(arr.length%2)arr.push(null);for(let k=0;k<arr.length-1;k++){for(let i=0;i<arr.length/2;i++){let a=arr[i],b=arr[arr.length-1-i];if(a!==null&&b!==null)matches.push(makeMatch(a,b))}arr.splice(1,0,arr.pop())}const spread=Array(R).fill(null);matches.forEach((m,i)=>spread[Math.floor(i*R/matches.length)]=m);return spread}
+const played=m=>m&&m.sa!==null&&m.sb!==null;
+function name(id){return s.players.find(p=>p.id===id)?.name??'Ej avgjort'}
+function table(g){const a=g.ids.map(id=>({id,mp:0,pts:0,gf:0,ga:0}));for(const m of g.matches.filter(played)){let p=a.find(x=>x.id===m.a),q=a.find(x=>x.id===m.b);p.mp++;q.mp++;p.gf+=m.sa;p.ga+=m.sb;q.gf+=m.sb;q.ga+=m.sa;if(m.sa===m.sb){p.pts++;q.pts++}else(m.sa>m.sb?p:q).pts+=3}return a.sort((p,q)=>q.pts-p.pts||(q.gf-q.ga)-(p.gf-p.ga)||q.gf-p.gf||p.id-q.id)}
+function createPlayoff(){
+  const [a,b]=s.groups.map(table);
+  s.playoff={qual:[{...a[0],group:0,rank:1},{...b[0],group:1,rank:1},{...a[1],group:0,rank:2},{...b[1],group:1,rank:2}],
+    semis:[makeMatch(a[0].id,b[1].id),makeMatch(b[0].id,a[1].id)],final:null,bronze:null};
+}
+const winner=m=>m.sa>m.sb?m.a:m.b;
+const loser=m=>m.sa>m.sb?m.b:m.a;
+function currentMatches(){if(s.stage==='group')return s.groups.map(g=>g.matches[s.round]);if(s.stage==='semi')return s.playoff.semis;if(s.stage==='final')return [s.playoff.final,s.playoff.bronze];return [null,null]}
+function nextMatches(){if(s.stage==='group'&&s.round+1<s.rounds)return s.groups.map(g=>g.matches[s.round+1]);return [null,null]}
+function available(){const busy=new Set(currentMatches().filter(Boolean).flatMap(m=>[m.a,m.b]));return s.players.filter(p=>!busy.has(p.id))}
+function trainingAvailable(i){const other=s.trainingPairs[1-i];return available().filter(p=>!other||p.id!==other.a&&p.id!==other.b)}
+function autoTraining(){
+  s.trainingPairs=[null,null];
+  if(s.stage!=='group')return;
+  let av=shuffle(available()).sort((a,b)=>(s.trainingCounts[a.id]||0)-(s.trainingCounts[b.id]||0));
+  // When only one reserve pair is possible, alternate the reserve arena.
+  let order=s.round%2?[1,0]:[0,1];
+  for(const i of order)if(av.length>=2)s.trainingPairs[i]={a:av.shift().id,b:av.shift().id};
+}
+function countTraining(){if(s.stage==='group')for(const pair of s.trainingPairs){if(pair)for(const id of [pair.a,pair.b])s.trainingCounts[id]=(s.trainingCounts[id]||0)+1}}
+function clearTraining(i){if(s.stage==='group'&&s.phase==='ready'&&[0,1].includes(i)){s.trainingPairs[i]=null;save();render()}}
+function setTraining(i,a,b){
+  if(s.stage!=='group'||s.phase!=='ready'||![0,1].includes(i)||a===b)return false;
+  const valid=trainingAvailable(i).map(p=>p.id);
+  if(!valid.includes(a)||!valid.includes(b))return false;
+  s.trainingPairs[i]={a,b};save();render();return true;
+}
+function setup(){const r=roundsFor(s.count),t=s.duration,planned=estimate(s.count,t),left=s.total*60-planned;
+return '<div class="heading"><div class="eyebrow">Två matchplaner · 6–12 spelare</div><h1>Dags för nedsläpp</h1><p class="muted">Lotta grupperna, beräkna matchtiden och starta två tävlingsmatcher samtidigt. Hockeyallsvenskan och Korpen är träningsplaner.</p></div><div class="setup-grid"><section class="panel"><h2>Deltagare &amp; inställningar</h2><form id="setup"><div class="fields"><div class="field"><label for="count">Antal spelare (6–12)</label><div class="count-stepper"><button type="button" class="secondary" data-act="count-down" aria-label="Minska deltagarantalet" '+(s.count<=6?'disabled':'')+'>−</button><input id="count" type="number" min="6" max="12" step="1" value="'+s.count+'" required><button type="button" class="secondary" data-act="count-up" aria-label="Öka deltagarantalet" '+(s.count>=12?'disabled':'')+'>+</button></div></div><div class="field"><label for="total">Tillgänglig tid (min)</label><input id="total" type="number" min="15" max="180" value="'+s.total+'" required></div><div class="field"><label for="duration">Matchtid</label><select id="duration">'+durationOptions(t)+'</select></div></div><div class="actions" style="margin-top:0"><button type="button" class="secondary small" data-act="recommend">Använd rekommenderad tid</button><span class="muted" style="font-size:.85rem">Förslag: '+fmt(recommend(s.count,s.total))+'</span></div><h3 style="margin-top:17px">Spelarnamn</h3><div class="names">'+s.names.map((n,i)=>'<label class="name"><span>'+String(i+1).padStart(2,'0')+'</span><input data-name="'+i+'" aria-label="Spelare '+(i+1)+'" required maxlength="45" placeholder="Spelare '+(i+1)+'" value="'+esc(n)+'"></label>').join('')+'</div><div class="error" id="error" role="alert"></div><div class="actions"><button type="submit">Lotta och visa första omgången</button><button type="button" class="secondary" data-act="demo">Fyll med testnamn</button></div></form></section><aside class="panel"><div class="eyebrow">Tidsplan</div><h2>'+sizes(s.count).join(' + ')+' spelare i grupperna</h2><div class="time-plan"><div class="metric"><small>Matchtid</small><strong>'+fmt(t)+'</strong></div><div class="metric"><small>Omgångar</small><strong>'+r+'</strong></div><div class="metric"><small>Beräknad tid</small><strong>'+fmt(planned)+'</strong></div><div class="metric"><small>Marginal</small><strong style="color:'+(left>=0?'var(--green)':'#ff9ca5')+'">'+(left<0?'−':'')+fmt(Math.abs(left))+'</strong></div></div><div class="plan-lines"><div class="plan-line"><span>Gruppspel ('+r+' × '+fmt(t)+')</span><b>'+minText(r*t)+'</b></div><div class="plan-line"><span>Matchbyten ('+(r-1)+' × 01:30)</span><b>'+minText((r-1)*90)+'</b></div><div class="plan-line"><span>Paus före semifinal</span><b>4 min</b></div><div class="plan-line"><span>Semifinaler samtidigt</span><b>'+fmt(t)+'</b></div><div class="plan-line"><span>Paus före final</span><b>1 min 30 s</b></div><div class="plan-line"><span>Final och bronsmatch samtidigt</span><b>'+fmt(t)+'</b></div></div>'+
+(left<0?'<div class="notice">Det här upplägget överskrider totaltiden. Korta matcherna, öka totaltiden eller minska deltagarantalet.</div>':left<300?'<div class="notice">Mindre än fem minuters marginal. Överväg kortare matchtid.</div>':'')+
+'<p class="info">Pauserna är bara planering. Du väljer själv när varje omgång startar. Matchklockan stoppar automatiskt vid 00:00 med en slutsignal.</p><p class="info">Vinst 3 p, oavgjort 1 p, förlust 0 p. Målskillnad, gjorda mål och därefter ursprunglig lottning skiljer vid lika placering. De två bästa i varje grupp går till semifinal. Grupp A:s etta möter Grupp B:s tvåa och tvärtom. Resultat sparas lokalt i webbläsaren.</p></aside></div>'}
+function durationOptions(t){return Array.from({length:19},(_,i)=>30+i*15).map(v=>'<option value="'+v+'" '+(v===t?'selected':'')+'>'+fmt(v)+'</option>').join('')}
+function startTournament(){const names=s.names.map(n=>n.trim());const err=document.getElementById('error');if(names.some(n=>!n)||new Set(names.map(n=>n.toLocaleLowerCase('sv'))).size!==names.length){err.textContent='Ange alla namn och använd olika namn för varje spelare.';return}if(estimate(s.count,s.duration)>s.total*60&&!confirm('Tidsplanen överskrider tillgänglig tid. Vill du ändå lotta?'))return;s.players=shuffle(names).map((name,id)=>({name,id}));s.rounds=roundsFor(s.count);s.groups=arenas.map((_,i)=>{const ids=s.players.filter((_,j)=>j%2===i).map(p=>p.id);return {ids,matches:schedule(ids,s.rounds)}});s.stage='group';s.round=0;s.phase='ready';s.remaining=s.duration;s.roundLength=s.duration;s.deadline=null;s.draft={};autoTraining();save();render();window.scrollTo(0,0)}
+function statusText(){return {ready:'Redo för nedsläpp',running:'Match pågår',paused:'Matchen pausad',results:'Match slut · registrera resultat',finished:'Turneringen klar'}[s.phase]}
+function roundTitle(){return s.stage==='group'?'Omgång '+(s.round+1)+' av '+s.rounds:s.stage==='semi'?'Semifinaler':s.stage==='final'?'Final & bronsmatch':'Hockeymästaren'}
+function remaining(){return s.phase==='running'?Math.max(0,Math.ceil((s.deadline-Date.now())/1000)):s.remaining}
+function clock(){let time=remaining();let phase=s.phase;return '<section class="clock-panel '+(phase==='running'?'running':phase==='results'?'ended':'')+'"><div class="clock-side"><div class="eyebrow">'+(s.stage==='group'?'Gruppspel':'Slutspel')+'</div><h2>'+roundTitle()+'</h2><p class="muted" id="elapsed">Använd tid: '+fmt(elapsed())+' / '+fmt(s.total*60)+'</p>'+(s.stage==='group'?'<div class="rounddots">'+Array.from({length:s.rounds},(_,i)=>'<span class="dot '+(i<s.round?'done':i===s.round?'now':'')+'"></span>').join('')+'</div>':'')+'</div><div class="clock-center"><div id="clock" class="clock '+(phase==='running'?'running':phase==='results'?'ended':'')+'">'+fmt(time)+'</div><div id="clock-label" class="clock-label" role="status">'+statusText()+'</div></div><div><div class="clock-actions">'+(phase==='ready'?'<button class="primary" data-act="start">▶ Starta '+(s.stage==='group'?'omgång':'slutspelsmatcher')+'</button>':phase==='running'?'<button class="secondary" data-act="pause">Ⅱ Pausa</button><button class="secondary" data-act="stop">Avsluta match</button>':phase==='paused'?'<button class="primary" data-act="start">▶ Fortsätt</button><button class="secondary" data-act="reset-clock">Återställ</button><button class="secondary" data-act="stop">Avsluta match</button>':phase==='results'?'<span class="status gold">Resultatläge</span>':'<span class="status gold">Färdigspelat</span>')+'</div>'+(phase==='ready'?'<div class="clock-settings"><label for="round-length" class="muted">Matchtid</label><select id="round-length">'+durationOptions(s.roundLength)+'</select></div>':'')+'</div></section>'}
+function elapsed(){return s.startedAt?Math.max(0,Math.floor(((s.finishedAt||Date.now())-s.startedAt)/1000)):0}
+function stats(g){return '<div class="table-wrap"><table><thead><tr><th>#</th><th>Spelare</th><th title="Spelade">M</th><th title="Målskillnad">MS</th><th title="Poäng">P</th></tr></thead><tbody>'+table(g).map((r,i)=>'<tr class="'+(i<2&&r.mp?'leader':'')+'"><td>'+(i+1)+'</td><td title="'+esc(name(r.id))+'">'+esc(name(r.id))+'</td><td>'+r.mp+'</td><td>'+((r.gf-r.ga)>0?'+':'')+(r.gf-r.ga)+'</td><td>'+r.pts+'</td></tr>').join('')+'</tbody></table></div>'}
+function scoreInputs(m,i){let draft=s.draft[i]||{};return '<div class="scoreline"><span class="player">'+esc(name(m.a))+'</span><input form="results" class="score" data-score="'+i+':sa" name="'+i+':sa" aria-label="Mål för '+esc(name(m.a))+'" type="number" inputmode="numeric" min="0" max="999" step="1" required placeholder="–" value="'+esc(m.sa??draft.sa??'')+'"><span class="colon">:</span><input form="results" class="score" data-score="'+i+':sb" name="'+i+':sb" aria-label="Mål för '+esc(name(m.b))+'" type="number" inputmode="numeric" min="0" max="999" step="1" required placeholder="–" value="'+esc(m.sb??draft.sb??'')+'"><span class="player">'+esc(name(m.b))+'</span></div>'}
+function arenaCard(a,i){let m=currentMatches()[i],next=nextMatches()[i],g=s.groups[i];let special=s.stage!=='group';let title=special?(s.stage==='semi'&&i<2?'Semifinal '+(i+1):s.stage==='final'&&i===0?'Final':'Ledig arena'):'Grupp '+String.fromCharCode(65+i);return '<section class="panel arena" style="--accent:'+a.color+'"><div class="arena-head">'+rink+'<div><p class="muted" style="font-size:.8rem">'+title+'</p><h2>'+a.name+'</h2></div><span class="status '+(m&&s.phase==='running'?'live':'')+'">'+(!m?'Paus':s.phase==='ready'?'Redo':s.phase==='running'?'Pågår':s.phase==='paused'?'Pausad':'Slut')+'</span></div><div class="arena-body">'+(m?'<div class="match"><div class="match-title">'+(s.phase==='results'?'Ange slutresultat':'Aktuell match')+'</div>'+(s.phase==='results'?scoreInputs(m,i):'<div class="scoreline" style="grid-template-columns:1fr auto 1fr"><span class="player">'+esc(name(m.a))+'</span><b class="muted">VS</b><span class="player">'+esc(name(m.b))+'</span></div>')+'</div>':'<div class="match empty">Ingen match i denna omgång</div>')+
+(s.stage==='group'?'<div class="next">Nästa omgång: <b>'+(next?esc(name(next.a))+' – '+esc(name(next.b)):s.round+1<s.rounds?'Vila':'Slutspel')+'</b></div><div style="margin-top:15px"><h3>Tabell <span class="muted" style="font-size:.78rem;font-weight:500">· Topp 2 går vidare</span></h3>'+stats(g)+'</div><details class="schedule" '+(openSchedules.has(i)?'open':'')+' data-schedule="'+i+'"><summary>Hela spelschemat</summary>'+g.matches.map((m,j)=>'<div class="fixture"><span>'+(j+1)+'. '+(m?esc(name(m.a))+' – '+esc(name(m.b)):'Vila')+'</span><b style="white-space:nowrap">'+(played(m)?m.sa+' : '+m.sb:m?'–':'')+'</b>'+(played(m)?'<button class="secondary small" data-act="edit" data-group="'+i+'" data-match="'+j+'" aria-label="Ändra resultat">✎</button>':'')+'</div>').join('')+'</details>':'')+'</div></section>'}
+const openSchedules=new Set();
+function trainingCard(arena,i){
+  const av=trainingAvailable(i), pair=s.trainingPairs[i], selectable=s.phase==='ready'&&av.length>=2;
+  const opts=k=>'<option value="">Välj spelare</option>'+av.map(p=>'<option value="'+p.id+'" '+(pair&&pair[k]===p.id?'selected':'')+'>'+esc(p.name)+'</option>').join('');
+  return '<article class="panel reserve-card" style="--accent:'+arena.color+'"><div class="reserve-head"><div class="eyebrow">Arena '+arena.number+' · Utanför tävlan</div><h2>'+arena.name+'</h2></div><div class="reserve-match">'+(pair?'<div class="match-title">Träningsmatch</div><div class="reserve-versus"><strong>'+esc(name(pair.a))+'</strong><span class="muted">VS</span><strong>'+esc(name(pair.b))+'</strong></div>':'<p class="muted">'+(av.length<2?'Inte tillräckligt med lediga spelare':'Ingen träningsmatch vald')+'</p>')+'</div>'+
+  (s.phase==='ready'?'<form class="reserve-form" data-training="'+i+'"><div class="pick"><select name="a" aria-label="'+arena.name+' spelare 1" required '+(selectable?'':'disabled')+'>'+opts('a')+'</select><b class="muted">VS</b><select name="b" aria-label="'+arena.name+' spelare 2" required '+(selectable?'':'disabled')+'>'+opts('b')+'</select></div><div class="actions"><button type="submit" class="secondary small" '+(selectable?'':'disabled')+'>Välj träningsmatch</button><button type="button" class="secondary small" data-act="clear-training" data-index="'+i+'" '+(pair?'':'disabled')+'>Ingen match</button></div></form>':'<p class="info">Träningsmatchen räknas inte i cupen.</p>')+'</article>';
+}
+function trainingSection(){
+  const av=available(), assigned=new Set(s.trainingPairs.filter(Boolean).flatMap(m=>[m.a,m.b])), waiting=av.filter(p=>!assigned.has(p.id));
+  return '<section class="training-section"><div class="training-heading"><div><div class="eyebrow">Reservplaner · Träning</div><h2>Träningsmatcher</h2><p class="muted">Frivilliga matcher för lediga spelare. Resultaten påverkar inte tabellerna.</p></div>'+(s.phase==='ready'?'<button class="secondary small" data-act="shuffle-training" '+(av.length<2?'disabled':'')+'>Lotta om träningsmatcherna</button>':'')+'</div><div class="training-grid">'+trainingArenas.map(trainingCard).join('')+'</div><div class="waiting-line"><span class="muted">Vilar:</span> '+(waiting.length?waiting.map(p=>'<span class="chip">'+esc(p.name)+'</span>').join(''):'<span class="muted">Ingen just nu</span>')+'</div></section>';
+}
+function qualifiers(){if(!s.playoff)return '';return '<div class="qualifiers">'+s.playoff.qual.map(q=>'<div class="panel qualifier '+(q.rank===2?'runner-up':'')+'"><span class="status '+(q.rank===2?'gold':'')+'">'+(q.rank===2?'Grupptvåa':'Gruppvinnare')+'</span><strong>'+esc(name(q.id))+'</strong><span class="muted" style="font-size:.88rem">'+arenas[q.group].name+'</span></div>').join('')+'</div>'}
+function playoffMatch(m,i,title,subtitle,active,tone){
+  const done=played(m), editing=active&&s.phase==='results', status=done?'Avgjord':active?(s.phase==='running'?'Pågår':s.phase==='paused'?'Pausad':editing?'Ange resultat':'Redo'):'Kommande';
+  let content;
+  if(!m){
+    const labels=tone==='bronze'?['Förlorare semi 1','Förlorare semi 2']:['Vinnare semi 1','Vinnare semi 2'];
+    content=labels.map(label=>'<div class="bracket-player waiting"><span>'+label+'</span><b>–</b></div>').join('');
+  }else if(editing){
+    content=['a','b'].map(k=>{const key='s'+k,d=s.draft[i]||{};return '<div class="bracket-player"><span>'+esc(name(m[k]))+'</span><input form="results" class="score bracket-score" data-score="'+i+':'+key+'" name="'+i+':'+key+'" aria-label="Mål för '+esc(name(m[k]))+'" type="number" inputmode="numeric" min="0" max="999" step="1" required placeholder="–" value="'+esc(m[key]??d[key]??'')+'"></div>'}).join('');
+  }else{
+    content=['a','b'].map(k=>'<div class="bracket-player '+(done&&winner(m)===m[k]?'match-winner':'')+'"><span>'+esc(name(m[k]))+'</span><b>'+(done?m['s'+k]:'–')+'</b></div>').join('');
+  }
+  return '<article class="bracket-match '+tone+(active?' active-match':'')+'"><div class="bracket-head"><div><div class="eyebrow">'+subtitle+'</div><h3>'+title+'</h3></div><span class="status '+(active&&s.phase==='running'?'live':'')+'">'+status+'</span></div>'+content+'</article>';
+}
+function bracket(){
+  const semi=s.stage==='semi',final=s.stage==='final';
+  return '<section class="panel playoff-bracket"><div class="bracket-grid"><div class="bracket-column"><div class="bracket-column-label">01 / SEMIFINALER</div>'+playoffMatch(s.playoff.semis[0],0,'Semifinal 1','NHL',semi,'semi')+playoffMatch(s.playoff.semis[1],1,'Semifinal 2','SHL',semi,'semi')+'</div><div class="bracket-connector" aria-hidden="true"><div class="connector-line"></div><span>Vinnare<br>Förlorare</span></div><div class="bracket-column"><div class="bracket-column-label">02 / MEDALJMATCHER</div>'+playoffMatch(s.playoff.final,0,'Final · guld &amp; silver','NHL',final,'gold')+playoffMatch(s.playoff.bronze,1,'Bronsmatch · plats 3–4','SHL',final,'bronze')+'</div></div></section>';
+}
+function finalActions(){
+  const group=s.stage==='group', result=s.phase==='results';
+  return '<section class="panel final-actions"><div><h3>'+(result?'Registrera alla matchresultat':'Turneringen styrs av dig')+'</h3><p class="muted" style="font-size:.9rem">'+(result?(group?'Spara resultaten för att förbereda nästa omgång.':'Vid oavgjort, avgör med straffar eller förlängning och ange ett resultat med en vinnare.'):(s.phase==='ready'?'Starta när alla spelare är på plats. Pauserna är inte tidsstyrda.':'Alla pågående matcher följer samma klocka.'))+'</p><div id="error" class="error" role="alert"></div></div><div class="actions">'+(result?'<form id="results"><button type="submit">'+(s.stage==='final'?'Spara &amp; visa prispallen':s.stage==='semi'?'Spara &amp; förbered medaljmatcherna':s.round+1===s.rounds?'Spara &amp; förbered semifinal':'Spara &amp; förbered nästa omgång')+'</button></form>':'')+'<button class="secondary small" data-act="reset-all">Starta om cupen</button></div></section>';
+}
+function podium(){
+  const f=s.playoff.final,b=s.playoff.bronze;
+  const winners=[{rank:2,id:loser(f),label:'Silver',tone:'silver'},{rank:1,id:winner(f),label:'Guld',tone:'gold'},{rank:3,id:played(b)?winner(b):null,label:'Brons',tone:'bronze'}];
+  return '<section class="panel podium-screen"><div class="eyebrow">Slutresultat · Hockeycupen</div><div class="podium-trophy" aria-hidden="true">🏆</div><h1>Vi har en mästare!</h1><p class="muted">Grattis '+esc(name(winner(f)))+'!</p><div class="podium">'+winners.map(w=>'<article class="podium-place '+w.tone+'"><div class="medal"><span>'+w.rank+'</span></div><div class="podium-label">'+w.label+'</div><h2>'+esc(w.id===null?'Ej avgjort':name(w.id))+'</h2><div class="podium-block"><span>'+w.rank+'</span></div></article>').join('')+'</div><div class="podium-summary"><span>Final: <b>'+esc(name(f.a))+' '+f.sa+' : '+f.sb+' '+esc(name(f.b))+'</b></span>'+(played(b)?'<span>Bronsmatch: <b>'+esc(name(b.a))+' '+b.sa+' : '+b.sb+' '+esc(name(b.b))+'</b></span><span>4:e plats: <b>'+esc(name(loser(b)))+'</b></span>':'<span>Bronsmatchen är inte registrerad.</span>')+'</div><p class="muted podium-time">Turneringen genomförd på '+minText(elapsed())+'.</p></section><div class="actions podium-actions"><button data-act="reset-all" class="danger">Starta ny turnering</button></div>';
+}
+function dashboard(){
+  if(s.stage==='done')return podium();
+  if(s.stage==='group')return clock()+'<div class="arena-grid">'+arenas.map(arenaCard).join('')+'</div>'+trainingSection()+finalActions();
+  return '<div class="heading playoff-heading"><div class="eyebrow">Hockeycupen · Slutspel</div><h1>'+ (s.stage==='semi'?'Vägen till guldet':'Medaljmatcherna')+'</h1><p class="muted">'+(s.stage==='semi'?'Två gruppvinnare och två grupptvåor gör upp om medaljerna.':'Vinnarna spelar om guld och silver. Förlorarna från semifinalerna möts i bronsmatchen.')+'</p></div>'+clock()+qualifiers()+bracket()+finalActions();
+}
+function render(){app.innerHTML=s.stage==='setup'?setup():dashboard()}
+function finishRound(){if(s.phase!=='running'&&s.phase!=='paused')return;if(stopDialog.open)stopDialog.close('cancel');s.phase='results';s.remaining=0;s.deadline=null;beep('stop');save();render()}
+let audio=null;
+function beep(kind){
+  try{
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC)return;
+    audio??=new AC();
+    audio.resume().then(()=>{
+      // Detuned sawtooth tones imitate a rough, low arena horn.
+      const start=audio.currentTime+0.015;
+      const duration=kind==='start'?0.72:2.1;
+      const end=start+duration;
+      const envelope=audio.createGain();
+      const filter=audio.createBiquadFilter();
+      filter.type='lowpass';
+      filter.frequency.setValueAtTime(1050,start);
+      filter.Q.value=0.7;
+      filter.connect(envelope).connect(audio.destination);
+      envelope.gain.setValueAtTime(.001,start);
+      envelope.gain.exponentialRampToValueAtTime(.36,start+.09);
+      envelope.gain.setValueAtTime(.36,end-.18);
+      envelope.gain.exponentialRampToValueAtTime(.001,end);
+      for(const [frequency,level] of [[154,.60],[161,.40]]){
+        const osc=audio.createOscillator(),mix=audio.createGain();
+        osc.type='sawtooth';
+        osc.frequency.setValueAtTime(frequency*.92,start);
+        osc.frequency.exponentialRampToValueAtTime(frequency,start+.14);
+        osc.frequency.setValueAtTime(frequency,end-.18);
+        osc.frequency.exponentialRampToValueAtTime(frequency*.90,end);
+        mix.gain.value=level;
+        osc.connect(mix).connect(filter);
+        osc.start(start);osc.stop(end+.02);
+        osc.onended=()=>{osc.disconnect();mix.disconnect()};
+      }
+    }).catch(()=>{});
+  }catch(e){}
+}
+function startClock(){if(!['ready','paused'].includes(s.phase))return;const initial=s.phase==='ready';if(initial){s.startedAt??=Date.now();beep('start')}else beep('start');s.phase='running';s.deadline=Date.now()+s.remaining*1000;save();render()}
+function pauseClock(){if(s.phase!=='running')return;s.remaining=remaining();s.deadline=null;s.phase='paused';save();render()}
+function resetClock(){if(s.phase!=='paused')return;if(!confirm('Återställa matchklockan för denna omgång?'))return;s.phase='ready';s.remaining=s.roundLength;s.deadline=null;save();render()}
+function submitResults(){if(s.phase!=='results')return;const previousStage=s.stage;let ms=currentMatches();let scores=[];for(let i=0;i<ms.length;i++){if(!ms[i])continue;let d=s.draft[i]||{};let a=Number(d.sa),b=Number(d.sb);if(d.sa==null||d.sb==null||d.sa===''||d.sb===''||!Number.isInteger(a)||!Number.isInteger(b)||a<0||b<0||a>999||b>999){document.getElementById('error').textContent='Fyll i båda målantalen för varje match.';return}if(s.stage!=='group'&&a===b){document.getElementById('error').textContent='Slutspelsmatcher måste ha en vinnare. Avgör med straffar eller förlängning.';return}scores.push([i,a,b])}for(let [i,sa,sb] of scores)Object.assign(ms[i],{sa,sb});countTraining();if(s.stage==='group'){if(s.round+1<s.rounds)s.round++;else{createPlayoff();s.stage='semi'}}else if(s.stage==='semi'){s.playoff.final=makeMatch(...s.playoff.semis.map(winner));s.playoff.bronze=makeMatch(...s.playoff.semis.map(loser));s.stage='final'}else{s.stage='done';s.phase='finished';s.finishedAt=Date.now();save();render();window.scrollTo(0,0);return}s.phase='ready';s.roundLength=s.duration;s.remaining=s.duration;s.deadline=null;s.draft={};autoTraining();save();render();if(s.stage!==previousStage)window.scrollTo(0,0);toast('Resultat sparade. Starta nästa omgång när ni är redo.')}
+function editScore(i,j){if(s.stage!=='group')return;const m=s.groups[i].matches[j];if(!played(m))return;let a=prompt('Mål för '+name(m.a),m.sa);if(a===null)return;let b=prompt('Mål för '+name(m.b),m.sb);if(b===null)return;if(!/^\d{1,3}$/.test(a)||!/^\d{1,3}$/.test(b)){toast('Ange giltiga heltal 0–999.');return;}m.sa=Number(a);m.sb=Number(b);save();render()}
+function changePlayerCount(n,focusAction){
+  if(s.stage!=='setup'||!Number.isInteger(n)||n<6||n>12)return;
+  s.count=n;
+  s.names=Array.from({length:n},(_,i)=>s.names[i]??'');
+  if(!s.manual)s.duration=recommend(s.count,s.total);
+  save();
+  render();
+  if(focusAction)document.querySelector('button[data-act="'+focusAction+'"]')?.focus();
+}
+document.addEventListener('click',e=>{let b=e.target.closest('button[data-act]');if(!b)return;switch(b.dataset.act){case'count-down':changePlayerCount(s.count-1,'count-down');break;case'count-up':changePlayerCount(s.count+1,'count-up');break;case'recommend':s.manual=false;s.duration=recommend(s.count,s.total);save();render();break;case'demo':s.names=Array.from({length:s.count},(_,i)=>'Testspelare '+(i+1));save();render();break;case'start':startClock();break;case'pause':pauseClock();break;case'stop':openStopDialog();break;case'reset-clock':resetClock();break;case'shuffle-training':if(s.phase==='ready'){autoTraining();save();render()}break;case'clear-training':clearTraining(+b.dataset.index);break;case'reset-all':openResetDialog();break;case'edit':editScore(+b.dataset.group,+b.dataset.match);break}});
+document.addEventListener('input',e=>{const el=e.target;if(el.dataset.name!==undefined){s.names[+el.dataset.name]=el.value;save()}if(el.dataset.score){const [i,k]=el.dataset.score.split(':');s.draft[i]??={};s.draft[i][k]=el.value;save()}});
+document.addEventListener('change',e=>{const el=e.target;if(el.id==='count'||el.id==='total'){let n=Number(el.value),min=el.id==='count'?6:15,max=el.id==='count'?12:180;if(!Number.isInteger(n)||n<min||n>max){el.value=s[el.id];toast('Ange ett heltal mellan '+min+' och '+max+'.');return}if(el.id==='count'){changePlayerCount(n);return}s[el.id]=n;if(!s.manual)s.duration=recommend(s.count,s.total);save();render()}else if(el.id==='duration'){s.manual=true;s.duration=Number(el.value);save();render()}else if(el.id==='round-length'&&s.phase==='ready'){s.roundLength=Number(el.value);s.remaining=s.roundLength;save();render()}});
+document.addEventListener('toggle',e=>{if(e.target.dataset?.schedule!==undefined){const i=Number(e.target.dataset.schedule);if(e.target.open)openSchedules.add(i);else openSchedules.delete(i)}},true);
+document.addEventListener('submit',e=>{const f=e.target;if(f.id==='setup'){e.preventDefault();startTournament()}else if(f.id==='results'){e.preventDefault();submitResults()}else if(f.dataset.training!==undefined){e.preventDefault();const d=new FormData(f),x=d.get('a'),y=d.get('b');if(x===''||y===''||x===y){toast('Välj två olika lediga spelare.');return}if(!setTraining(+f.dataset.training,Number(x),Number(y)))toast('Spelarna måste vara lediga och får inte spela på båda träningsplanerna.')}});
+const stopDialog=document.getElementById('stop-dialog');
+function openStopDialog(){
+  if(!['running','paused'].includes(s.phase))return;
+  stopDialog.returnValue='cancel';
+  if(!stopDialog.open)stopDialog.showModal();
+}
+stopDialog.addEventListener('close',()=>{
+  if(stopDialog.returnValue==='stop')finishRound();
+});
+const resetDialog=document.getElementById('reset-dialog');
+function openResetDialog(){
+  resetDialog.returnValue='cancel';
+  if(!resetDialog.open)resetDialog.showModal();
+}
+resetDialog.addEventListener('close',()=>{
+  if(resetDialog.returnValue!=='reset')return;
+  s=fresh();
+  openSchedules.clear();
+  save();
+  render();
+  window.scrollTo(0,0);
+  toast('Turneringen har återställts.');
+});
+document.getElementById('sound').addEventListener('click',()=>{beep('start');setTimeout(()=>beep('stop'),1200)});
+document.getElementById('full').addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){toast('Använd webbläsarens helskärmsläge.')}});
+function tick(){if(s.phase==='running'){let left=remaining();if(left===0){finishRound();return}let c=document.getElementById('clock');if(c)c.textContent=fmt(left)}let e=document.getElementById('elapsed');if(e)e.textContent='Använd tid: '+fmt(elapsed())+' / '+fmt(s.total*60)}
+if(s.phase==='running'&&remaining()===0){s.phase='results';s.remaining=0;s.deadline=null;save()}render();setInterval(tick,150);
+
+</script></body></html>
